@@ -1,0 +1,3 @@
+[submodule "src/hal"]
+	path = src/hal
+	url = https://github.com/navoff/stm32-like-hal.git

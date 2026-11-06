@@ -1,0 +1,237 @@
+(footprint "KX-327S"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.437579 -6.842816 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "50732a34-9bc1-4ca2-9df6-b0bd9b996430")
+		(effects
+			(font
+				(size 3.48544 3.48544)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "KX-327S"
+		(at -7.436636 0.89667 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6198ebee-0278-4d42-8ee6-2a44cdb7cac9")
+		(effects
+			(font
+				(size 1.9304 1.9304)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "314287a4-7925-4ea3-9db5-12dad4eba442")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7ea5b8f0-266b-4171-8e44-87ecb6f9a213")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetfile ".kicad_sch")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.1 -2)
+		(end -4.1 1.8)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e21189fe-32a6-4bab-95c1-78721de784b4")
+	)
+	(fp_line
+		(start 1.5 -2)
+		(end -1.6 -2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b09a70f1-193d-42a8-b7da-659eb07d52f4")
+	)
+	(fp_line
+		(start 1.5 1.8)
+		(end -1.6 1.8)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3382ecc1-a720-4404-9b9e-2828091d54c9")
+	)
+	(fp_line
+		(start 4 -2)
+		(end 4 1.8)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a57d79f7-fdc5-4f75-bf52-edd1d5c5d380")
+	)
+	(fp_arc
+		(start -4.1 -0.5)
+		(mid -3.65 -0.05)
+		(end -4.1 0.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f4cbd4ad-6285-4c03-82f5-9d6a597a3a66")
+	)
+	(fp_line
+		(start -4.1 -2)
+		(end -4.1 1.8)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2a3ed091-e973-4b51-9357-a1b89a1878b0")
+	)
+	(fp_line
+		(start -3.1 -2)
+		(end -3.1 1.8)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1457ec5a-89f6-41d1-9c4d-8abf907978aa")
+	)
+	(fp_line
+		(start 4 -2)
+		(end -4.1 -2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "00c30e0d-be68-4f13-85fc-d6bce7a0894d")
+	)
+	(fp_line
+		(start 4 -2)
+		(end 4 1.8)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "181a71de-8517-4b3e-b9d0-722eb9509ee3")
+	)
+	(fp_line
+		(start 4 1.8)
+		(end -4.1 1.8)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0c7a428a-d3ad-4f44-9739-ead87b71430a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.05 -0.1 0)
+		(layer "F.Fab")
+		(uuid "5d205e63-0f72-4bfa-8dad-6d458b6ddf86")
+		(effects
+			(font
+				(size 2.2 2.2)
+				(thickness 0.264)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.8 1.6)
+		(size 1.3 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "afefbddd-fa2e-4e14-99ce-8df0ddbe2912")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape rect)
+				(size 1.3 1.9)
+			)
+			(layer "B.Cu"
+				(shape rect)
+				(size 1.3 1.9)
+			)
+		)
+	)
+	(pad "2" smd rect
+		(at 2.7 1.6)
+		(size 1.3 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a866cb10-b1ee-4633-85a0-4028204fd26a")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape rect)
+				(size 1.3 1.9)
+			)
+			(layer "B.Cu"
+				(shape rect)
+				(size 1.3 1.9)
+			)
+		)
+	)
+	(pad "3" smd rect
+		(at 2.7 -1.6)
+		(size 1.3 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "51d83043-487f-4370-99be-68fd75834cbc")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape rect)
+				(size 1.3 1.9)
+			)
+			(layer "B.Cu"
+				(shape rect)
+				(size 1.3 1.9)
+			)
+		)
+	)
+	(pad "4" smd rect
+		(at -2.8 -1.6)
+		(size 1.3 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6991c5db-8b02-41dc-8d0e-1d67d3a93ffd")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape rect)
+				(size 1.3 1.9)
+			)
+			(layer "B.Cu"
+				(shape rect)
+				(size 1.3 1.9)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

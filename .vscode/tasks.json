@@ -1,0 +1,90 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "CMake Preset: Configure (retro_clock_rev002)",
+            "type": "shell",
+            "command": "cmake",
+            "args": ["--preset", "retro_clock_rev002"],
+            "options": { "cwd": "${workspaceFolder}/prj/cmake" },
+            "group": "build",
+            "problemMatcher": [],
+            "detail": "Configure using CMake preset retro_clock_rev002"
+        },
+        {
+            "label": "CMake Preset: Build Debug (retro_clock_rev002)",
+            "type": "shell",
+            "command": "cmake",
+            "args": ["--build", "--preset", "retro_clock_rev002_debug"],
+            "options": { "cwd": "${workspaceFolder}/prj/cmake" },
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": ["$gcc"],
+            "detail": "Build using CMake preset retro_clock_rev002_debug"
+        },
+        {
+            "label": "CMake Preset: Build Release (retro_clock_rev002)",
+            "type": "shell",
+            "command": "cmake",
+            "args": ["--build", "--preset", "retro_clock_rev002_release"],
+            "options": { "cwd": "${workspaceFolder}/prj/cmake" },
+            "group": "build",
+            "problemMatcher": ["$gcc"],
+            "detail": "Build using CMake preset retro_clock_rev002_release"
+        },
+        {
+            "label": "CMake Preset: Clean Debug (retro_clock_rev002)",
+            "type": "shell",
+            "command": "cmake",
+            "args": ["--build", "--preset", "retro_clock_rev002_debug", "--target", "clean"],
+            "options": { "cwd": "${workspaceFolder}/prj/cmake" },
+            "group": "build",
+            "problemMatcher": [],
+            "detail": "Clean Debug build"
+        },
+        {
+            "label": "Flash: Debug with OpenOCD (CMSIS-DAP)",
+            "type": "shell",
+            "command": "openocd",
+            "args": [
+                "-c", "adapter driver cmsis-dap",
+                "-c", "cmsis_dap_vid_pid 0xc251 0xf001",
+                "-c", "cmsis_dap_backend hid",
+                "-c", "transport select swd",
+                "-c", "adapter speed 1000",
+                "-f", "target/stm32f1x.cfg",
+                "-c", "program ${workspaceFolder}/prj/cmake/build/retro_clock_rev002/Debug/nixie verify reset exit"
+            ],
+            "group": "build",
+            "problemMatcher": [],
+            "dependsOn": ["CMake Preset: Build Debug (retro_clock_rev002)"],
+            "detail": "Flash Debug build using OpenOCD with CMSIS-DAP"
+        },
+        {
+            "label": "Flash: Release with OpenOCD (CMSIS-DAP)",
+            "type": "shell",
+            "command": "openocd",
+            "args": [
+                "-c", "adapter driver cmsis-dap",
+                "-c", "cmsis_dap_vid_pid 0xc251 0xf001",
+                "-c", "cmsis_dap_backend hid",
+                "-c", "transport select swd",
+                "-c", "adapter speed 1000",
+                "-f", "target/stm32f1x.cfg",
+                "-c", "program ${workspaceFolder}/prj/cmake/build/retro_clock_rev002/Release/nixie verify reset exit"
+            ],
+            "group": "build",
+            "problemMatcher": [],
+            "dependsOn": ["CMake Preset: Build Release (retro_clock_rev002)"],
+            "detail": "Flash Release build using OpenOCD with CMSIS-DAP"
+        },
+        {
+            "label": "Show Memory Usage (Debug)",
+            "type": "shell",
+            "command": "arm-none-eabi-size",
+            "args": ["${workspaceFolder}/prj/cmake/build/retro_clock_rev002/Debug/nixie"],
+            "group": "build",
+            "problemMatcher": [],
+            "detail": "Show memory usage of Debug build"
+        }
+    ]
+}

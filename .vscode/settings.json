@@ -1,0 +1,21 @@
+{
+    "C_Cpp.intelliSenseEngine": "default",
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/prj/cmake/build/retro_clock_rev002/compile_commands.json",
+
+    "cmake.useCMakePresets": "always",
+    "cmake.sourceDirectory": "${workspaceFolder}/prj/cmake",
+    "cmake.configureOnOpen": true,
+    "cmake.copyCompileCommands": "${workspaceFolder}/prj/cmake/build/compile_commands.json",
+
+    "cortex-debug.armToolchainPath": "/usr/bin",
+    "cortex-debug.openocdPath": "/usr/local/bin/openocd",
+    "cortex-debug.gdbPath": "arm-none-eabi-gdb",
+
+    "files.associations": {
+        "*.h": "c",
+        "*.c": "c",
+        "*.s": "arm",
+        "*.ld": "linkerscript"
+    }
+}

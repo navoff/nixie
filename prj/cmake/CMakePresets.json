@@ -1,0 +1,23 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": { "major": 3, "minor": 21 },
+  "configurePresets": [
+    {
+      "name": "retro_clock_rev002",
+      "displayName": "Retro clock rev002, STM32F100C6 (Ninja Multi-Config)",
+      "generator": "Ninja Multi-Config",
+      "binaryDir": "${sourceDir}/build/retro_clock_rev002",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/../../src/hal/system/arm-none-eabi-gcc.cmake",
+        "CMAKE_CONFIGURATION_TYPES": "Debug;Release",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+        "MCU_FAMILY": "STM32F1XX",
+        "HW_TYPE": "HW_TYPE__RETRO_CLOCK_REV002"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "retro_clock_rev002_debug",   "configurePreset": "retro_clock_rev002", "configuration": "Debug",   "jobs": 0 },
+    { "name": "retro_clock_rev002_release", "configurePreset": "retro_clock_rev002", "configuration": "Release", "jobs": 0 }
+  ]
+}

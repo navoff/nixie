@@ -1,0 +1,17 @@
+prj/cmake/build
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.spec-review/
+docs/superpowers
+# KiCad
+sch/**/*.lck
+sch/**/.history/
+sch/**/*-backups/
+sch/**/fp-info-cache
+sch/**/*.kicad_prl
+docs/hal_open_source_review.md
+docs/app_review.md
+output/

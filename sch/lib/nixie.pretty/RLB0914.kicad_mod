@@ -1,0 +1,108 @@
+(footprint "RLB0914"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -1.719463 -7.315974 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "f0bf4bc6-fa23-4d57-a6d1-038f98263175")
+		(effects
+			(font
+				(size 5.09411 5.09411)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "RLB0914"
+		(at 4.449112 -0.89667 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "716735c5-e9a6-4c5f-a189-e04ff304d440")
+		(effects
+			(font
+				(size 1.9304 1.9304)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5afb04e0-8027-4eee-ae47-ccdab7a5fe2c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "463ceebd-7cb3-4c3a-982e-6f69d8a42a26")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetfile ".kicad_sch")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 0 -4.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "11e28753-c5a2-441d-86a0-4c45804cecf2")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 -4.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "303614f4-3f64-4351-90ae-739890feab98")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -1.75 0)
+		(layer "F.Fab")
+		(uuid "90ccc5c7-fbda-4895-8f2f-b3e9c170d5c6")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.24)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -2.49999 0.00001)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "9675f79b-4bcf-460b-ba45-2cb2985b49fb")
+	)
+	(pad "2" thru_hole circle
+		(at 2.49999 -0.00001)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "677884aa-4b01-4295-b185-08e3299bde0f")
+	)
+	(embedded_fonts no)
+)

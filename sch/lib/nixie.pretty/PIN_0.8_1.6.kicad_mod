@@ -1,0 +1,77 @@
+(footprint "PIN_0.8_1.6"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.186677 0.377174 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "de91d14a-d594-40a9-8129-84093a87acec")
+		(effects
+			(font
+				(size 3.48544 3.48544)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "PIN_0.8_1.6"
+		(at 4.095424 -3.717155 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "10bd8aea-2dc7-476b-bf5e-a56084aef791")
+		(effects
+			(font
+				(size 3.48544 3.48544)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1e4e8cc0-837b-4d05-a47f-56c138012a43")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fe768b24-7663-48cb-afd1-f8b336e1a25c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetfile ".kicad_sch")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "${REFERENCE}"
+		(at 0.04 -1.44 0)
+		(layer "F.Fab")
+		(uuid "cc520dab-df2e-48dc-9741-88da9432cc18")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.096)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0.04 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "73b587a5-4070-41ff-92b6-1c85cd4aef53")
+	)
+	(embedded_fonts no)
+)

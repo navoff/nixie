@@ -1,0 +1,95 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug STM32F100 (CMSIS-DAP)",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/prj/cmake/build/retro_clock_rev002/Debug/nixie",
+            "request": "launch",
+            "type": "cortex-debug",
+            "runToEntryPoint": "main",
+            "servertype": "openocd",
+            "configFiles": ["target/stm32f1x.cfg"],
+            "openOCDPreConfigLaunchCommands": [
+                "adapter driver cmsis-dap",
+                "cmsis_dap_vid_pid 0xc251 0xf001",
+                "cmsis_dap_backend hid",
+                "transport select swd",
+                "adapter speed 1000"
+            ],
+            "searchDir": ["/usr/local/share/openocd/scripts", "/usr/share/openocd/scripts"],
+            "openOCDLaunchCommands": ["init", "reset init", "halt"],
+            "preLaunchTask": "CMake Preset: Build Debug (retro_clock_rev002)",
+            "showDevDebugOutput": "raw",
+            "liveWatch": { "enabled": true, "samplesPerSecond": 4 }
+        },
+        {
+            "name": "Debug STM32F100 (CMSIS-DAP) - No Build",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/prj/cmake/build/retro_clock_rev002/Debug/nixie",
+            "request": "launch",
+            "type": "cortex-debug",
+            "runToEntryPoint": "main",
+            "servertype": "openocd",
+            "configFiles": ["target/stm32f1x.cfg"],
+            "openOCDPreConfigLaunchCommands": [
+                "adapter driver cmsis-dap",
+                "cmsis_dap_vid_pid 0xc251 0xf001",
+                "cmsis_dap_backend hid",
+                "transport select swd",
+                "adapter speed 1000"
+            ],
+            "searchDir": ["/usr/local/share/openocd/scripts", "/usr/share/openocd/scripts"],
+            "openOCDLaunchCommands": ["init", "reset init", "halt"],
+            "showDevDebugOutput": "raw",
+            "liveWatch": { "enabled": true, "samplesPerSecond": 4 }
+        },
+        {
+            "name": "Attach STM32F100 (CMSIS-DAP)",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/prj/cmake/build/retro_clock_rev002/Debug/nixie",
+            "request": "attach",
+            "type": "cortex-debug",
+            "servertype": "openocd",
+            "configFiles": ["target/stm32f1x.cfg"],
+            "openOCDPreConfigLaunchCommands": [
+                "adapter driver cmsis-dap",
+                "cmsis_dap_vid_pid 0xc251 0xf001",
+                "cmsis_dap_backend hid",
+                "transport select swd",
+                "adapter speed 1000"
+            ],
+            "searchDir": ["/usr/local/share/openocd/scripts", "/usr/share/openocd/scripts"],
+            "openOCDLaunchCommands": ["init", "halt"],
+            "showDevDebugOutput": "raw",
+            "liveWatch": { "enabled": true, "samplesPerSecond": 4 }
+        },
+        {
+            "name": "Flash and Debug STM32F100 (CMSIS-DAP)",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/prj/cmake/build/retro_clock_rev002/Debug/nixie",
+            "request": "launch",
+            "type": "cortex-debug",
+            "runToEntryPoint": "main",
+            "servertype": "openocd",
+            "configFiles": ["target/stm32f1x.cfg"],
+            "openOCDPreConfigLaunchCommands": [
+                "adapter driver cmsis-dap",
+                "cmsis_dap_vid_pid 0xc251 0xf001",
+                "cmsis_dap_backend hid",
+                "transport select swd",
+                "adapter speed 1000"
+            ],
+            "searchDir": ["/usr/local/share/openocd/scripts", "/usr/share/openocd/scripts"],
+            "openOCDLaunchCommands": [
+                "init",
+                "program ${workspaceFolder}/prj/cmake/build/retro_clock_rev002/Debug/nixie verify",
+                "reset init",
+                "halt"
+            ],
+            "preLaunchTask": "CMake Preset: Build Debug (retro_clock_rev002)",
+            "showDevDebugOutput": "raw",
+            "liveWatch": { "enabled": true, "samplesPerSecond": 4 }
+        }
+    ]
+}
