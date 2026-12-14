@@ -4,6 +4,8 @@
 
 [![CI](https://github.com/navoff/nixie/actions/workflows/ci.yml/badge.svg)](https://github.com/navoff/nixie/actions/workflows/ci.yml)
 
+![Часы на четырёх лампах ИН-14 с зелёной подсветкой](docs/images/nixie-clock.png)
+
 Настольные часы на четырёх газоразрядных индикаторах ИН-14 с микроконтроллером STM32F100. В
 репозитории прошивка, схемы и платы KiCad для часов и переходников под лампы, сборочный чертёж.
 

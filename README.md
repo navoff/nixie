@@ -4,6 +4,8 @@ English | [Русский](README.ru.md)
 
 [![CI](https://github.com/navoff/nixie/actions/workflows/ci.yml/badge.svg)](https://github.com/navoff/nixie/actions/workflows/ci.yml)
 
+![Nixie clock with four IN-14 tubes and green backlight](docs/images/nixie-clock.png)
+
 A desk clock on four IN-14 nixie tubes driven by an STM32F100 microcontroller. This repository
 holds the firmware, the KiCad schematics and boards of the clock and of the tube adapters, and
 an assembly drawing.
