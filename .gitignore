@@ -15,3 +15,8 @@ sch/**/*.kicad_prl
 docs/hal_open_source_review.md
 docs/app_review.md
 output/
+
+# Local enclosure drafts and fit checks
+/mechanical/enclosure/__pycache__/
+/mechanical/**/*-fit.stl
+/mechanical/**/fit-check.step

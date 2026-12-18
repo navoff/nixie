@@ -4,11 +4,13 @@ English | [Русский](README.ru.md)
 
 [![CI](https://github.com/navoff/nixie/actions/workflows/ci.yml/badge.svg)](https://github.com/navoff/nixie/actions/workflows/ci.yml)
 
+![Nixie clock in the Arch case with a blinking separator and moving green backlight](docs/images/nixie-clock-arch.gif)
+
 ![Nixie clock with four IN-14 tubes and green backlight](docs/images/nixie-clock.png)
 
 A desk clock on four IN-14 nixie tubes driven by an STM32F100 microcontroller. This repository
-holds the firmware, the KiCad schematics and boards of the clock and of the tube adapters, and
-an assembly drawing.
+holds the firmware, KiCad schematics and boards for the clock and tube adapters, an assembly
+drawing and a [3D-printable Arch case](#3d-printable-arch-case).
 
 The firmware shows the time from the on-chip RTC on multiplexed tubes, blinks or holds the
 separator dot, runs backlight effects on four LEDs under the tubes and lets you set the time with
@@ -77,6 +79,8 @@ phone app. The module name and PIN are set once over AT commands, outside of thi
 | `prj/cmake/` | CMake project, presets and `build_all.sh` |
 | `prj/fix_format.sh` | clang-format over the firmware sources |
 | `sch/` | KiCad schematics and boards, PDFs and `make_pdfs.sh` that rebuilds them |
+| [`mechanical/cases/`](mechanical/cases/) | Ready-to-print STL files and STEP assemblies |
+| [`mechanical/enclosure/`](mechanical/enclosure/) | Python scripts that read the board layout and generate the case |
 | `.vscode/` | Build, flash and debug tasks for VS Code |
 
 ## Schematics and boards
@@ -98,8 +102,44 @@ reportlab (`KICAD_PYTHON`, `/usr/bin/python3` by default). The drawing is the F.
 layers with the board title block: every footprint carries its reference designator as
 `${REFERENCE}` text on the fab layer. The parts list page comes from `sch/tools/parts_list.py`.
 
-The designs were moved from P-CAD 2006 through Altium Designer. The KiCad files are now the only
-source.
+## 3D-printable Arch case
+
+| Variant | Fasteners |
+|---|---|
+| [Arch Direct](mechanical/cases/arch-direct/) | M3 screws thread directly into the plastic. |
+| [Arch Inserts](mechanical/cases/arch-inserts/) | Use 10 M3 brass heat-set inserts, 4 mm outside diameter and 5 mm long. |
+
+Print one of each part from the directory for your chosen variant.
+
+- `tray.stl` - base
+- `hood.stl` - cover
+- `frame.stl` - arch
+
+| Button head screws | Arch Direct | Arch Inserts |
+|---|---|---|
+| Board (4) | M3 × 10 mm | M3 × 6 mm |
+| Arch (2) | M3 × 10 mm | M3 × 10 mm |
+| Case halves (4) | M3 × 16 mm | M3 × 16 mm |
+
+Open `case.step` to view the assembly.
+
+### How to generate the models
+
+1. Go to the repository root.
+2. Extract the board dimensions using Python with KiCad 10's `pcbnew` module and Matplotlib.
+
+   ```sh
+   /usr/bin/python3 mechanical/enclosure/extract_layout.py
+   ```
+
+3. In a Python environment with CadQuery 2.5.2, run the command for your chosen variant.
+
+   ```sh
+   python3 mechanical/enclosure/case.py             # Arch Direct
+   python3 mechanical/enclosure/case.py --inserts   # Arch Inserts
+   ```
+
+4. Find the models in `output/arch-direct/` or `output/arch-inserts/`.
 
 ## Building
 
